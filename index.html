@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HELLO_WORLD // matrix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="rain"></canvas>
+
+  <main class="stage">
+    <div class="terminal" role="region" aria-label="terminal">
+      <header class="bar">
+        <span class="dot dot--r"></span>
+        <span class="dot dot--y"></span>
+        <span class="dot dot--g"></span>
+        <span class="bar__title">root@nebuchadnezzar: ~/wake</span>
+      </header>
+
+      <div class="screen">
+        <p class="line"><span class="prompt">$</span> ssh wake@matrix --port 1999</p>
+        <p class="line muted">[ok] tunneling through construct...</p>
+        <p class="line muted">[ok] handshake complete</p>
+        <p class="line"><span class="prompt">$</span> ./greet --mode=human</p>
+
+        <h1 class="hello" id="hello" aria-label="Hello, world."></h1>
+
+        <p class="sub" id="sub"></p>
+
+        <div class="row">
+          <button class="pill pill--red" id="redpill">
+            <span class="pill__glyph">◉</span> take the red pill
+          </button>
+          <button class="pill pill--blue" id="bluepill">
+            <span class="pill__glyph">◉</span> take the blue pill
+          </button>
+        </div>
+
+        <p class="line cursor"><span class="prompt">$</span> <span class="blink">_</span></p>
+      </div>
+
+      <footer class="status">
+        <span>conn: <b id="conn">stable</b></span>
+        <span>uplink: <b>0.42 gb/s</b></span>
+        <span>node: <b>zion-03</b></span>
+        <span class="clock" id="clock">--:--:--</span>
+      </footer>
+    </div>
+  </main>
+
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <p id="overlayText"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
